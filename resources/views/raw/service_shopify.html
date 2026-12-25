@@ -155,6 +155,67 @@ h1,h2,h3,.metric,.brand{font-family:var(--font-display);font-optical-sizing:auto
 .hdr-brand:hover .am-mark rect:nth-child(2),.brand:hover .am-mark rect:nth-child(2){transform:scaleY(1.08)}
 .hdr-brand:hover .am-mark rect:nth-child(3),.brand:hover .am-mark rect:nth-child(3){transform:scaleY(1.14)}
 </style>
+
+<style id="door-rich-css">
+.phero{padding-block:clamp(2.5rem,5vw,4.25rem) clamp(2.5rem,5vw,3.5rem) !important}
+.dr-hero{
+  display:grid;
+  grid-template-columns:minmax(0,1.15fr) minmax(0,.95fr);
+  gap:2.5rem 4rem;
+  align-items:center;
+}
+@media (max-width:900px){
+  .dr-hero{grid-template-columns:1fr}
+}
+.dr-visual{
+  position:relative;
+  border-radius:1.15rem;
+  overflow:hidden;
+  border:1px solid var(--line);
+  background:var(--panel-2,#EAECE9);
+  aspect-ratio:4/3;
+}
+.dr-visual img{
+  width:100%;height:100%;object-fit:cover;display:block;
+}
+.dr-badge{
+  position:absolute;left:1rem;right:1rem;bottom:1rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:.85rem 1.1rem;border-radius:.75rem;
+  background:rgba(20,18,18,.82);
+  color:#F4F1EC;
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  border:1px solid rgba(255,255,255,.12);
+}
+.dr-badge span{font-family:var(--font-mono,ui-monospace,monospace);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;opacity:.72}
+.dr-badge b{font-family:var(--font-display,var(--font));font-size:1.15rem;font-weight:600;letter-spacing:-.02em}
+.dr-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;
+  margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--line);
+}
+.dr-stats b{display:block;font-family:var(--font-display,var(--font));font-size:clamp(1.35rem,2.4vw,1.9rem);font-weight:600;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.dr-stats span{display:block;font-family:var(--font-mono,ui-monospace,monospace);font-size:.68rem;color:var(--subtle);margin-top:.15rem}
+
+.dr-ba{
+  background:#161414;color:#E8E4E0;
+  padding:clamp(3rem,6vw,4.5rem) 0;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.dr-ba h2{color:#E8E4E0;margin-bottom:1.5rem}
+.dr-ba__row{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,1.2fr);
+  gap:.5rem 2rem;padding:1.2rem 0;border-top:1px solid rgba(232,228,224,.12);
+  font-size:.94rem;align-items:baseline;
+}
+.dr-ba__row:last-child{border-bottom:1px solid rgba(232,228,224,.12)}
+.dr-ba__row strong{font-weight:600;color:#E8E4E0}
+.dr-ba__old{color:rgba(232,228,224,.52)}
+.dr-ba__new{color:#4ADE80;font-weight:500}
+@media (max-width:720px){
+  .dr-ba__row{grid-template-columns:1fr;gap:.25rem}
+}
+</style>
+
 </head>
 <body>
 <script>if(location.search.includes('embed'))document.body.classList.add('embed');</script>
@@ -185,7 +246,8 @@ h1,h2,h3,.metric,.brand{font-family:var(--font-display);font-optical-sizing:auto
 <main>
 
 <section class="phero">
-  <div class="wrap">
+  <div class="wrap dr-hero">
+    <div>
     <p class="kicker"><i style="background:#8B5E34"></i>Shopify Store Management</p>
     <h1>Shopify operations built to convert</h1>
     <p class="lead">Daily storefront care, product merchandising, speed cleanup, Liquid theme edits, and conversion-rate tuning so paid and organic traffic actually buys.</p>
@@ -193,8 +255,26 @@ h1,h2,h3,.metric,.brand{font-family:var(--font-display);font-optical-sizing:auto
       <a class="btn btn--pri" href="/audit/">Request free 5-min audit</a>
       <a class="btn btn--out" href="/results/">View results</a>
     </div>
+  
+      <div class="dr-stats"><div><b>+42%</b><span>Mobile CVR</span></div><div><b>1.4s</b><span>Target LCP</span></div><div><b>−9</b><span>Apps removed</span></div></div>
+    </div>
+    <div class="dr-visual">
+      <img src="/images/case-shopify.webp" alt="Matte dark glass supplement jar and ceramic scoop on travertine plinth" width="1000" height="750" decoding="async" />
+      <div class="dr-badge">
+        <span>Benchmark · 30 days</span>
+        <b>+42% mobile CVR</b>
+      </div>
+    </div>
   </div>
 </section>
+<section class="dr-ba">
+  <div class="wrap">
+    <p class="kicker" style="color:rgba(232,228,224,.55)">Typical shift</p>
+    <h2>Before vs. after</h2>
+    <div><div class="dr-ba__row"><strong>Mobile speed (LCP)</strong><span class="dr-ba__old">Before: 3.8s with app bloat</span><span class="dr-ba__new">After: 1.4s lean Liquid theme</span></div><div class="dr-ba__row"><strong>Conversion rate</strong><span class="dr-ba__old">Before: 1.9% leaky PDP flow</span><span class="dr-ba__new">After: 2.7% with bundle CRO</span></div><div class="dr-ba__row"><strong>Theme workflow</strong><span class="dr-ba__old">Before: Live theme edits</span><span class="dr-ba__new">After: Duplicate preview staging QA</span></div></div>
+  </div>
+</section>
+
 
 <section class="sec">
   <div class="wrap g2">
