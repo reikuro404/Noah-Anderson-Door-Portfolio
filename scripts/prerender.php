@@ -75,6 +75,7 @@ $public = __DIR__ . '/../public';
 copyDir("$public/build", "$dist/build");
 copyDir("$public/images", "$dist/images");
 copyDir("$public/fonts", "$dist/fonts");
+copyDir("$public/vendor", "$dist/vendor");
 foreach (['favicon.ico', 'apple-touch-icon.png', 'icon-192.png', 'og.jpg'] as $f) {
     if (file_exists("$public/$f")) copy("$public/$f", "$dist/$f");
 }
