@@ -1,6 +1,6 @@
 {
     "$schema": "https://www.schemastore.org/package.json",
-    "name": "reikuro-portfolio",
+    "name": "abdul-manan-door-portfolio",
     "private": true,
     "type": "module",
     "scripts": {
