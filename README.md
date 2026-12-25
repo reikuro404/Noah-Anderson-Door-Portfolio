@@ -1,4 +1,4 @@
-# Abdul Manan — Door Portfolio (Laravel + Blade + React 19 + Vite)
+# Noah Anderson — Door Portfolio (Laravel + Blade + React 19 + Vite)
 
 Full-stack portfolio built with **Laravel 13**, **PHP 8.3+**, **Blade**, **React 19**, **Tailwind CSS v4**, **Vite 8**, and **SQLite**.
 

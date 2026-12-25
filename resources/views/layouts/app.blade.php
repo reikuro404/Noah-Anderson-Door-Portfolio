@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>@yield('title', 'Abdul Manan — SEO Expert, Meta Ads, Google Ads & Shopify Store Management')</title>
-<meta name="description" content="@yield('description', 'Abdul Manan helps brands grow with technical SEO, Meta Ads, Google Ads, and Shopify store management. Remote-first, built around net profit.')" />
+<title>@yield('title', 'Noah Anderson — SEO Expert, Meta Ads, Google Ads & Shopify Store Management')</title>
+<meta name="description" content="@yield('description', 'Noah Anderson helps brands grow with technical SEO, Meta Ads, Google Ads, and Shopify store management. Remote-first, built around net profit.')" />
 <meta name="theme-color" content="#E8E4E0" />
 <link rel="icon" href="/images/favicon.ico" sizes="any" />
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<script>try{if(localStorage.getItem('abdul-mode')==='dark')document.documentElement.setAttribute('data-mode','dark');}catch(e){}</script>
+<script>try{if(localStorage.getItem('noah-mode')==='dark')document.documentElement.setAttribute('data-mode','dark');}catch(e){}</script>
 @vite(['resources/css/app.css', 'resources/js/app.jsx'])
 </head>
 <body>
@@ -23,7 +23,7 @@
         <rect x="11.5" y="10.5" width="5" height="14.5" rx="1.5" fill="currentColor" opacity=".68" />
         <rect x="20" y="3" width="5" height="22" rx="1.5" fill="var(--accent)" />
       </svg>
-      <span>Abdul Manan</span>
+      <span>Noah Anderson</span>
     </a>
 
     <nav class="am-nav hidden lg:inline-flex items-center gap-1 p-1 rounded-full border border-[var(--line)] bg-[var(--panel)]" aria-label="Primary">
@@ -68,7 +68,7 @@
 
     <div class="grid grid-cols-2 md:grid-cols-4 gap-8 py-10 text-sm">
       <div class="col-span-2 md:col-span-1">
-        <p class="font-display font-semibold text-base">Abdul Manan</p>
+        <p class="font-display font-semibold text-base">Noah Anderson</p>
         <p class="text-white/60 mt-2 leading-relaxed">Built with Laravel, Blade, React, Tailwind CSS, and Vite.</p>
       </div>
       <div>
@@ -101,7 +101,7 @@
     </div>
 
     <div class="pt-6 border-t border-white/10 flex flex-wrap justify-between gap-2 text-xs text-white/50">
-      <span>© {{ date('Y') }} Abdul Manan</span>
+      <span>© {{ date('Y') }} Noah Anderson</span>
       <span>Remote-first, worldwide</span>
     </div>
   </div>

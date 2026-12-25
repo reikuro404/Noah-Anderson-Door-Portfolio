@@ -1,5 +1,5 @@
 @extends('layouts.app')
-@section('title', 'Enquiries Inbox — Abdul Manan')
+@section('title', 'Enquiries Inbox — Noah Anderson')
 @section('content')
 <section class="py-16 sm:py-20 border-b border-[var(--line)]">
   <div class="shell">
